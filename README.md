@@ -2,7 +2,7 @@
 
 This project is a Spam Detection System that predicts whether a given email or SMS message is Spam or Not Spam using Natural Language Processing (NLP) and Machine Learning techniques.
 The system is implemented in Python and deployed as an interactive Streamlit web app.
-## 3 ✅ Project Overview
+##  ✅ Project Overview
 
 Spam messages are a major concern in digital communication. This project uses the SMS Spam Collection Dataset and applies text preprocessing, feature extraction, and machine learning algorithms to classify messages as Spam or Ham (Not Spam).
 
