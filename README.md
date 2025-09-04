@@ -136,7 +136,7 @@ joblib / pickle → Model saving
 
 ## ✅ How to Run Locally
 1. Clone the Repository
-git clone https://github.com/yourusername/spam-detector.git
+git clone https://github.com/Wardaifti/Spam-Email-Classifier
 cd spam-detector
 
 2. Install Dependencies
